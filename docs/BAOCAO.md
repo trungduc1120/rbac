@@ -1,6 +1,10 @@
 # Báo cáo Ex. Fullstack RBAC (nội dung để chép vào mẫu Ex3-RBAC-MaSV-HoTenSV.docx)
 
-**Họ tên / MSSV:** …  **Repo GitHub:** …  **Link online:** …
+**Họ tên / MSSV:** Phạm Trung Đức / 20235296
+**Repo GitHub:** https://github.com/trungduc1120/rbac
+**Frontend online:** https://trungduc1120.github.io/rbac/
+**Backend online:** https://rbac-api-6y47.onrender.com/api/v1 (MongoDB Atlas)
+**Tài khoản thử:** duc.pt235296@sis.hust.edu.vn / Admin@2026 (super-admin)
 
 ## 1. Kiến trúc
 - Backend Express 5 + Mongoose, 3 collection: `permissions` (seed, chỉ đọc), `roles` (mảng mã quyền), `users` (mảng ObjectId `roles`).
@@ -11,9 +15,10 @@
 
 ## 2. Kết quả kiểm thử
 `newman run postman/RBAC.postman_collection.json`: 38 request, 69 assertion, 0 lỗi (T01–T24 đều đạt).
+Đã chạy cùng bộ Postman trực tiếp vào bản online: 38 request, 69 assertion, 0 lỗi.
 Kiểm thử giao diện bằng Playwright: đăng nhập 4 vai trò, thêm/sửa/khóa người dùng, gán vai trò (allSettled), tạo vai trò, phân trang, debounce tìm kiếm, xóa token → về đăng nhập, responsive 390px.
 
-## 3. Ảnh chụp (docs/screenshots)
+## 3. Ảnh chụp (docs/screenshots; ảnh online-*.png chụp từ bản triển khai)
 01 super-admin/Người dùng · 02 super-admin/Vai trò · 03 user-manager · 04 member (chỉ tab Hồ sơ) · 05 validation · 06 gán vai trò · 07 modal vai trò · 08 hết phiên · 09 mobile.
 
 ## 4. Câu hỏi vấn đáp nên chuẩn bị
