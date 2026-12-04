@@ -34,7 +34,7 @@ const ROLES = [
 ];
 
 // Dữ liệu theo mục 1.11: bản thân (super-admin), nhóm BTL (user-manager, auditor...), bạn xung quanh (member).
-// Email của 3 bạn xung quanh là email suy ra theo quy ước HUST (chưa xác nhận) — sửa nếu cần rồi chạy lại `npm run seed`.
+
 const DEFAULT_PASSWORD = "Admin@2026";
 const USERS = [
   { email: "duc.pt235296@sis.hust.edu.vn", fullName: "Phạm Trung Đức", roles: ["super-admin"] },
@@ -42,9 +42,9 @@ const USERS = [
   { email: "duong.nt235311@sis.hust.edu.vn", fullName: "Nguyễn Tùng Dương", roles: ["auditor"] },
   { email: "hoang.bl235332@sis.hust.edu.vn", fullName: "Bùi Lê Hoàng", roles: ["tro-giang"] },
   { email: "thanh.mn235431@sis.hust.edu.vn", fullName: "Mai Nhật Thành", roles: ["member"] },
-  { email: "tuyen.pn@sis.hust.edu.vn", fullName: "Phạm Ngọc Tuyên", roles: ["member"] },
-  { email: "dan.tb@sis.hust.edu.vn", fullName: "Trần Bá Dân", roles: ["member"] },
-  { email: "hung.nm@sis.hust.edu.vn", fullName: "Nguyễn Mạnh Hùng", roles: ["member"] },
+  { email: "tuyen.pn235455@sis.hust.edu.vn", fullName: "Phạm Ngọc Tuyên", roles: ["member"] },
+  { email: "dan.tb235291@sis.hust.edu.vn", fullName: "Trần Bá Dân", roles: ["member"] },
+  { email: "hung.nm215388@sis.hust.edu.vn", fullName: "Nguyễn Mạnh Hùng", roles: ["member"] },
 ].map((u) => ({ password: DEFAULT_PASSWORD, ...u }));
 
 // Xóa dữ liệu cũ của 3 collection rồi tạo lại. Yêu cầu đã kết nối mongoose.

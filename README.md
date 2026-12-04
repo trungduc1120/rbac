@@ -34,9 +34,8 @@ Không mở bằng `file://` (CORS). Đổi backend: sửa hằng `API_BASE` tro
 | duong.nt235311@sis.hust.edu.vn | Nguyễn Tùng Dương | auditor |
 | hoang.bl235332@sis.hust.edu.vn | Bùi Lê Hoàng | tro-giang (vai trò tự tạo) |
 | thanh.mn235431@sis.hust.edu.vn | Mai Nhật Thành | member |
-| tuyen.pn@, dan.tb@, hung.nm@sis.hust.edu.vn | Phạm Ngọc Tuyên, Trần Bá Dân, Nguyễn Mạnh Hùng | member |
+| tuyen.pn235455@, dan.tb235291@, hung.nm215388@sis.hust.edu.vn | Phạm Ngọc Tuyên, Trần Bá Dân, Nguyễn Mạnh Hùng | member |
 
-> Email của 3 bạn xung quanh là suy ra theo quy ước, sửa trong `backend/seed.js` nếu khác rồi `npm run seed`.
 
 ## Kiểm thử
 
