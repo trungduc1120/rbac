@@ -45,6 +45,11 @@ const USERS = [
   { email: "tuyen.pn235455@sis.hust.edu.vn", fullName: "Phạm Ngọc Tuyên", roles: ["member"] },
   { email: "dan.tb235291@sis.hust.edu.vn", fullName: "Trần Bá Dân", roles: ["member"] },
   { email: "hung.nm215388@sis.hust.edu.vn", fullName: "Nguyễn Mạnh Hùng", roles: ["member"] },
+  // 4 tài khoản riêng cho giảng viên kiểm tra (mục 1.2 của mẫu báo cáo)
+  { email: "gv.admin@rbac-demo.vn", fullName: "GV Admin", roles: ["super-admin"], password: "GiangVien@2026" },
+  { email: "gv.manager@rbac-demo.vn", fullName: "GV Manager", roles: ["user-manager"], password: "GiangVien@2026" },
+  { email: "gv.auditor@rbac-demo.vn", fullName: "GV Auditor", roles: ["auditor"], password: "GiangVien@2026" },
+  { email: "gv.member@rbac-demo.vn", fullName: "GV Member", roles: ["member"], password: "GiangVien@2026" },
 ].map((u) => ({ password: DEFAULT_PASSWORD, ...u }));
 
 // Xóa dữ liệu cũ của 3 collection rồi tạo lại. Yêu cầu đã kết nối mongoose.
@@ -56,7 +61,8 @@ async function seed() {
   const roles = await Role.insertMany(ROLES);
   const roleId = Object.fromEntries(roles.map((r) => [r.code, r._id]));
 
-  for (const u of USERS) {
+  // Tạo theo thứ tự ngược để người đầu danh sách USERS có createdAt mới nhất -> đứng đầu khi sắp xếp -createdAt
+  for (const u of [...USERS].reverse()) {
     await User.create({
       email: u.email,
       fullName: u.fullName,
